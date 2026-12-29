@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Talavera en un clic: descubre qué visitar, dónde comer, comprar y disfrutar en Talavera de la Reina.">
+<title>Talavera en un clic | Descubre la ciudad</title>
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">TALAVERA <span>EN UN CLIC</span></a>
+<nav class="navlinks"><a href="#categorias">Explorar</a><a href="#semana-santa">Semana Santa</a><a href="#lugares">Imprescindibles</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-content">
+<div class="eyebrow">Tu ciudad, más cerca</div>
+<h1>Talavera,<br>en un clic.</h1>
+<p>Descubre rincones, comercios, gastronomía, cultura y tradiciones de Talavera de la Reina. Encuentra lo que buscas y llega fácilmente con Google Maps.</p>
+<form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="¿Qué te apetece descubrir en Talavera?" aria-label="Buscar en Talavera"><button type="submit">Buscar en la guía</button></form>
+</div></section>
+<section class="section wrap" id="categorias">
+<div class="section-head"><div><div class="kicker">Explora a tu manera</div><h2>¿Qué buscas en Talavera?</h2><p class="lead">Una guía para descubrir la ciudad, tanto si vienes de visita como si vives aquí.</p></div></div>
+<div class="grid" id="categoryGrid">
+<a class="cat" data-search="semana santa cofradias hermandades procesiones iglesias" href="https://www.google.com/maps/search/?api=1&query=Semana+Santa+cofradias+iglesias+Talavera+de+la+Reina" target="_blank" rel="noopener"><div class="cat-top">✝️</div><div class="cat-body"><h3>Semana Santa</h3><p>Hermandades, cofradías, templos y tradición.</p><span class="arrow">Explorar categoría ↗</span></div></a>
+<a class="cat" data-search="bares restaurantes cafeterias tapas comer" href="https://www.google.com/maps/search/?api=1&query=bares+restaurantes+Talavera+de+la+Reina" target="_blank" rel="noopener"><div class="cat-top">☕</div><div class="cat-body"><h3>Bares y restaurantes</h3><p>Tapas, cafeterías, restaurantes y terrazas.</p><span class="arrow">Explorar categoría ↗</span></div></a>
+<a class="cat" data-search="tiendas comercios compras ropa tecnologia" href="https://www.google.com/maps/search/?api=1&query=tiendas+comercios+Talavera+de+la+Reina" target="_blank" rel="noopener"><div class="cat-top">🛍️</div><div class="cat-body"><h3>Tiendas y comercios</h3><p>Comercio local, moda, tecnología y compras.</p><span class="arrow">Explorar categoría ↗</span></div></a>
+<a class="cat" data-search="turismo monumentos museos historia visitar" href="https://www.google.com/maps/search/?api=1&query=lugares+turisticos+Talavera+de+la+Reina" target="_blank" rel="noopener"><div class="cat-top">🏛️</div><div class="cat-body"><h3>Turismo y monumentos</h3><p>Historia, patrimonio, museos y lugares únicos.</p><span class="arrow">Explorar categoría ↗</span></div></a>
+<a class="cat" data-search="iglesias parroquias basilicas conventos ermitas" href="https://www.google.com/maps/search/?api=1&query=iglesias+Talavera+de+la+Reina" target="_blank" rel="noopener"><div class="cat-top">⛪</div><div class="cat-body"><h3>Iglesias y patrimonio</h3><p>Basílicas, parroquias, conventos y ermitas.</p><span class="arrow">Explorar categoría ↗</span></div></a>
+<a class="cat" data-search="parques jardines naturaleza paseo rio" href="https://www.google.com/maps/search/?api=1&query=parques+jardines+Talavera+de+la+Reina" target="_blank" rel="noopener"><div class="cat-top">🌳</div><div class="cat-body"><h3>Parques y naturaleza</h3><p>Jardines, zonas verdes y paseos junto al río.</p><span class="arrow">Explorar categoría ↗</span></div></a>
+<a class="cat" data-search="deporte gimnasios instalaciones clubes" href="https://www.google.com/maps/search/?api=1&query=instalaciones+deportivas+gimnasios+Talavera+de+la+Reina" target="_blank" rel="noopener"><div class="cat-top">⚽</div><div class="cat-body"><h3>Deportes</h3><p>Clubes, gimnasios e instalaciones deportivas.</p><span class="arrow">Explorar categoría ↗</span></div></a>
+<a class="cat" data-search="ocio cultura teatro cine eventos actividades" href="https://www.google.com/maps/search/?api=1&query=ocio+cultura+teatro+Talavera+de+la+Reina" target="_blank" rel="noopener"><div class="cat-top">🎭</div><div class="cat-body"><h3>Ocio y cultura</h3><p>Teatro, actividades, espectáculos y eventos.</p><span class="arrow">Explorar categoría ↗</span></div></a>
+</div><p class="empty" id="empty">No hay categorías que coincidan. Prueba con otra búsqueda.</p>
+</section>
+<section class="feature" id="semana-santa"><div class="wrap feature-box">
+<div class="feature-copy"><div class="kicker">Tradición y sentimiento</div><h2>La Semana Santa de Talavera</h2><p>Descubre las hermandades, cofradías, iglesias y puntos de interés de una de las tradiciones más especiales de la ciudad. Esta sección podrá reunir información de cada hermandad y enlaces directos para localizar sus templos y recorridos.</p><div class="chips"><span class="chip">Hermandades</span><span class="chip">Cofradías</span><span class="chip">Iglesias</span><span class="chip">Procesiones</span></div><a class="primary" href="https://www.google.com/maps/search/?api=1&query=iglesias+Talavera+de+la+Reina" target="_blank" rel="noopener">Ver iglesias en Google Maps ↗</a></div>
+<div class="feature-photo" role="img" aria-label="Imagen evocadora de patrimonio y tradición"></div>
+</div></section>
+<section class="section wrap" id="lugares"><div class="section-head"><div><div class="kicker">Para empezar a descubrir</div><h2>Lugares imprescindibles</h2><p class="lead">Algunos puntos conocidos de Talavera para abrir directamente su ubicación.</p></div></div>
+<div class="places">
+<article class="place"><h3>Basílica del Prado</h3><p>Uno de los templos más emblemáticos de Talavera, conocido por su cerámica.</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Basilica+Nuestra+Senora+del+Prado+Talavera+de+la+Reina" target="_blank" rel="noopener">⌖ Abrir en Google Maps ↗</a></article>
+<article class="place"><h3>La Colegiata</h3><p>La iglesia de Santa María la Mayor, en el casco histórico.</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=La+Colegiata+Santa+Maria+la+Mayor+Talavera" target="_blank" rel="noopener">⌖ Abrir en Google Maps ↗</a></article>
+<article class="place"><h3>Plaza del Pan</h3><p>Una de las plazas más representativas del centro histórico.</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Plaza+del+Pan+Talavera+de+la+Reina" target="_blank" rel="noopener">⌖ Abrir en Google Maps ↗</a></article>
+<article class="place"><h3>Museo Ruiz de Luna</h3><p>Un espacio dedicado a la tradición cerámica talaverana.</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Museo+Ruiz+de+Luna+Talavera+de+la+Reina" target="_blank" rel="noopener">⌖ Abrir en Google Maps ↗</a></article>
+<article class="place"><h3>Muralla y Torres Albarranas</h3><p>Vestigios destacados del pasado medieval de la ciudad.</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Torres+Albarranas+Talavera+de+la+Reina" target="_blank" rel="noopener">⌖ Abrir en Google Maps ↗</a></article>
+<article class="place"><h3>Jardines del Prado</h3><p>Un espacio verde tradicional junto a la Basílica del Prado.</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Jardines+del+Prado+Talavera+de+la+Reina" target="_blank" rel="noopener">⌖ Abrir en Google Maps ↗</a></article>
+</div>
+<div class="notice"><strong>Nota:</strong> esta es una primera maqueta funcional. Las búsquedas por categoría abren Google Maps; el directorio completo de comercios, bares, templos y servicios se irá incorporando con datos revisados para evitar información incorrecta o duplicada.</div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><div><div class="brand">TALAVERA <span>EN UN CLIC</span></div><small>Descubre Talavera de la Reina, a tu manera.</small></div><small>Guía independiente · Información en desarrollo</small></div></footer>
+<script>
+const form=document.getElementById('searchForm'),input=document.getElementById('searchInput'),cards=[...document.querySelectorAll('.cat')],empty=document.getElementById('empty');
+form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLocaleLowerCase('es');let visible=0;cards.forEach(card=>{const match=!q||card.dataset.search.includes(q)||card.innerText.toLocaleLowerCase('es').includes(q);card.style.display=match?'':'none';if(match)visible++});empty.style.display=visible?'none':'block';document.getElementById('categorias').scrollIntoView({behavior:'smooth'});});
+</script>
+</body></html>
